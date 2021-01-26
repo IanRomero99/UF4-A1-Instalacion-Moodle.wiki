@@ -7,6 +7,4 @@ REQUISITOS NECCESARIOS:
  
 INSTALACIÓN:
 
-
-
 https://github.com/IanRomero99/UF4-A1-Instalacion-Moodle/blob/main/Captura%201%20moodle.JPG
