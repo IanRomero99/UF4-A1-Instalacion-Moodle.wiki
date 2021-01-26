@@ -50,6 +50,14 @@ Ahora en este momento es lo ideal para crear la base de datos en mi caso ya la h
 Seguidamente nos aparecerá esta ventana que es para confirmar los términos y las condiciones que ofrece Moodle 
 ![](https://github.com/IanRomero99/UF4-A1-Instalacion-Moodle/blob/main/Captura%2014%20moodle.JPG)
 
+falta captura del error
+
+
+para poder solucionar el error hay que quitarle el punto y coma a la extension=intl y reinicar el apache 
+![](https://github.com/IanRomero99/UF4-A1-Instalacion-Moodle/blob/main/Captura%20xampp%20moodle.JPG)
+
+Y ya se nos habría arreglado el problema 
+![](https://github.com/IanRomero99/UF4-A1-Instalacion-Moodle/blob/main/Captura%2016%20moodle.JPG)
 
 
 
