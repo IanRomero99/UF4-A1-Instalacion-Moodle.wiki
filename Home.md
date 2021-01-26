@@ -26,8 +26,8 @@ Ahora que ha terminado de establecerse el Moodle lo que hay que hacer ahora es e
 Cuando se extraiga la carpeta habrá que pegarla dentro de C:\xampp\htodocs 
 ![](https://github.com/IanRomero99/UF4-A1-Instalacion-Moodle/blob/main/Captura%206%20moodle.JPG)
 
-Ahora que la hemos pegado la carpeta del Moodle en la ruta que he dicho anteriormente 
-
+Ahora que la hemos pegado la carpeta del Moodle en la ruta que he dicho anteriormente, esto va a tardar un rato 
+![](https://github.com/IanRomero99/UF4-A1-Instalacion-Moodle/blob/main/Captura%207%20moodle.JPG)
 
 
 
