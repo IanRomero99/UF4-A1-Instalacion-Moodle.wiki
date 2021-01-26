@@ -7,4 +7,5 @@ REQUISITOS NECCESARIOS:
  
 INSTALACIÓN:
 
+Empezamos primero buscamos (moodle) en el buscador de cualquier navegador para poder descargarlo en local 
 ![](https://github.com/IanRomero99/UF4-A1-Instalacion-Moodle/blob/main/Captura%201%20moodle.JPG)
