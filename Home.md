@@ -7,7 +7,7 @@ REQUISITOS NECCESARIOS:
  
 INSTALACIÓN:
 
-Empezamos primero buscamos (moodle) en el buscador de cualquier navegador para poder descargarlo en local y en la imagen aparecerá para poder instalar de dos maneras en .tar o en .zip en mi caso lo he instalado en .zip 
+Empezamos primero buscamos (Moodle) en el buscador de cualquier navegador para poder descargarlo en local y en la imagen aparecerá para poder instalar de dos maneras en .tar o en .zip en mi caso lo he instalado en .zip 
 ![](https://github.com/IanRomero99/UF4-A1-Instalacion-Moodle/blob/main/Captura%201%20moodle.JPG)
 
 En esta captura nos muestra donde guardar y descargar la carpeta comprimida, en mi caso lo voy a dejar aquí en descargas  
@@ -16,6 +16,16 @@ En esta captura nos muestra donde guardar y descargar la carpeta comprimida, en 
 Cuando se termine la instalación o quede poco para terminar la instalación en la página web nos saldrá como un agradecimiento por la instalación
 ![](https://github.com/IanRomero99/UF4-A1-Instalacion-Moodle/blob/main/Captura%203%20moodle.JPG) 
 
-Aquí podemos ver que queda muy poco para que se instale moodle en local en nuestro ordenador
+Ahora que ha terminado de establecerse el Moodle lo que hay que hacer ahora es extraer la carpeta
+![](https://github.com/IanRomero99/UF4-A1-Instalacion-Moodle/blob/main/Captura%205%20moodle.JPG)
+
+Cuando se extraiga la carpeta habrá que pegarla dentro de C:\xampp\htodocs 
+![](https://github.com/IanRomero99/UF4-A1-Instalacion-Moodle/blob/main/Captura%206%20moodle.JPG)
+
+Ahora que la hemos pegado la carpeta del Moodle en la ruta que he dicho anteriormente 
+
+
+
+Aquí podemos ver que queda muy poco para que se instale Moodle en local en nuestro ordenador
 ![](https://github.com/IanRomero99/UF4-A1-Instalacion-Moodle/blob/main/Captura%204%20moodle.JPG)
 
