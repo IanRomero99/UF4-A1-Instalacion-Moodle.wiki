@@ -6,4 +6,4 @@ REQUISITOS NECCESARIOS:
  La memoria recomendada es de 1GB pero es mejor tener más memoria
  
 INSTALACIÓN:
-github.com/IanRomero99/UF4-A1-Instalacion-Moodle/blob/main/Captura%201%20moodle.JPG
+![]github.com/IanRomero99/UF4-A1-Instalacion-Moodle/blob/main/Captura%201%20moodle.JPG
