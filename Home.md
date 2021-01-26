@@ -36,8 +36,10 @@ Nos aparecerá esto que nos muestra en que ruta esta todo, en mi caso no he toca
 ![](https://github.com/IanRomero99/UF4-A1-Instalacion-Moodle/blob/main/Captura%2010%20moodle.JPG) 
 
 En la siguiente ventana nos saldrá para escoger el idioma que deseemos ponerle al Moodle en local   
+![](https://github.com/IanRomero99/UF4-A1-Instalacion-Moodle/blob/main/Captura%209%20moodle.JPG)
 
-
+Aquí tendremos que cambiar la opción y poner MariaDB  
+![](https://github.com/IanRomero99/UF4-A1-Instalacion-Moodle/blob/main/Captura%20moodle%20danny.JPG)
 
 
 
