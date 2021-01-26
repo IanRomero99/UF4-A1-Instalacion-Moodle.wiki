@@ -44,6 +44,13 @@ Aquí tendremos que cambiar la opción y poner MariaDB
 En este ventana tendremos que dejar lo mismo puesto 
 ![](https://github.com/IanRomero99/UF4-A1-Instalacion-Moodle/blob/main/Captura%20moodle%20danny.JPG) 
 
+Ahora en este momento es lo ideal para crear la base de datos en mi caso ya la he creado, para crearla es muy fácil le tienes que dar arriba donde pone (nueva) y ponemos el nombre de Moodle 
+![](https://github.com/IanRomero99/UF4-A1-Instalacion-Moodle/blob/main/Captura%2013%20moodle.JPG)
+
+Seguidamente nos aparecerá esta ventana que es para confirmar los términos y las condiciones que ofrece Moodle 
+![](https://github.com/IanRomero99/UF4-A1-Instalacion-Moodle/blob/main/Captura%2014%20moodle.JPG)
+
+
 
 
 
