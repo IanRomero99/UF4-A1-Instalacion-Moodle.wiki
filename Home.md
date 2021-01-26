@@ -29,6 +29,15 @@ Cuando se extraiga la carpeta habrá que pegarla dentro de C:\xampp\htodocs
 Ahora que la hemos pegado la carpeta del Moodle en la ruta que he dicho anteriormente, esto va a tardar un rato 
 ![](https://github.com/IanRomero99/UF4-A1-Instalacion-Moodle/blob/main/Captura%207%20moodle.JPG)
 
+Seguidamente buscamos en nuestro navegador esto: localhost/moodle
+![](https://github.com/IanRomero99/UF4-A1-Instalacion-Moodle/blob/main/Captura%208%20moodle.JPG)
+
+Nos aparecerá esto que nos muestra en que ruta esta todo, en mi caso no he tocado nada por que todo parece estar correcto 
+![](https://github.com/IanRomero99/UF4-A1-Instalacion-Moodle/blob/main/Captura%2010%20moodle.JPG) 
+
+En la siguiente ventana nos saldrá para escoger el idioma que deseemos ponerle al Moodle en local   
+
+
 
 
 
