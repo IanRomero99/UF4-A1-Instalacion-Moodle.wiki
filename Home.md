@@ -14,7 +14,7 @@ En esta captura nos muestra donde guardar y descargar la carpeta comprimida, en 
 ![](https://github.com/IanRomero99/UF4-A1-Instalacion-Moodle/blob/main/Captura%202%20moodle.JPG)
 
 Cuando se termine la instalación o quede poco para terminar la instalación en la página web nos saldrá como un agradecimiento por la instalación
-![](https://github.com/IanRomero99/UF4-A1-Instalacion-Moodle/blob/main/Captura%202%20moodle.JPG) 
+![](https://github.com/IanRomero99/UF4-A1-Instalacion-Moodle/blob/main/Captura%203%20moodle.JPG) 
 
 Aquí podemos ver que queda muy poco para que se instale moodle en local en nuestro ordenador
 ![](https://github.com/IanRomero99/UF4-A1-Instalacion-Moodle/blob/main/Captura%204%20moodle.JPG)
