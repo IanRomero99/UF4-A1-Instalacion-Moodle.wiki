@@ -9,3 +9,13 @@ INSTALACIÓN:
 
 Empezamos primero buscamos (moodle) en el buscador de cualquier navegador para poder descargarlo en local y en la imagen aparecerá para poder instalar de dos maneras en .tar o en .zip en mi caso lo he instalado en .zip 
 ![](https://github.com/IanRomero99/UF4-A1-Instalacion-Moodle/blob/main/Captura%201%20moodle.JPG)
+
+En esta captura nos muestra donde guardar y descargar la carpeta comprimida, en mi caso lo voy a dejar aquí en descargas  
+![](https://github.com/IanRomero99/UF4-A1-Instalacion-Moodle/blob/main/Captura%202%20moodle.JPG)
+
+Cuando se termine la instalación o quede poco para terminar la instalación en la página web nos saldrá como un agradecimiento por la instalación
+![](https://github.com/IanRomero99/UF4-A1-Instalacion-Moodle/blob/main/Captura%202%20moodle.JPG) 
+
+Aquí podemos ver que queda muy poco para que se instale moodle en local en nuestro ordenador
+![](https://github.com/IanRomero99/UF4-A1-Instalacion-Moodle/blob/main/Captura%204%20moodle.JPG)
+
