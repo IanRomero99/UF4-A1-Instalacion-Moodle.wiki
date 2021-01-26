@@ -39,7 +39,11 @@ En la siguiente ventana nos saldrá para escoger el idioma que deseemos ponerle 
 ![](https://github.com/IanRomero99/UF4-A1-Instalacion-Moodle/blob/main/Captura%209%20moodle.JPG)
 
 Aquí tendremos que cambiar la opción y poner MariaDB  
-![](https://github.com/IanRomero99/UF4-A1-Instalacion-Moodle/blob/main/Captura%20moodle%20danny.JPG)
+![](https://github.com/IanRomero99/UF4-A1-Instalacion-Moodle/blob/main/Captura%2011%20moodle.JPG)
+
+En este ventana tendremos que dejar lo mismo puesto 
+![](https://github.com/IanRomero99/UF4-A1-Instalacion-Moodle/blob/main/Captura%20moodle%20danny.JPG) 
+
 
 
 
