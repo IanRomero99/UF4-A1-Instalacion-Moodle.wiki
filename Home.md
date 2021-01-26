@@ -5,3 +5,4 @@ REQUISITOS NECCESARIOS:
  El procesador recomendando puede ser mínimo 1Ghz
  La memoria recomendada es de 1GB pero es mejor tener más memoria
  
+INSTALACIÓN:
