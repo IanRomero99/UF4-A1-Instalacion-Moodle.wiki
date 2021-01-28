@@ -50,14 +50,21 @@ Ahora en este momento es lo ideal para crear la base de datos en mi caso ya la h
 Seguidamente nos aparecerá esta ventana que es para confirmar los términos y las condiciones que ofrece Moodle 
 ![](https://github.com/IanRomero99/UF4-A1-Instalacion-Moodle/blob/main/Captura%2014%20moodle.JPG)
 
-falta captura del error
-
-
-para poder solucionar el error hay que quitarle el punto y coma a la extension=intl y reinicar el apache 
-![](https://github.com/IanRomero99/UF4-A1-Instalacion-Moodle/blob/main/Captura%20xampp%20moodle.JPG)
-
-Y ya se nos habría arreglado el problema 
+Esta ventana te indica las comprobaciones que contiene el Moodle a mi me saldrán avisos en amarillo, pero nos permiten avanzar en la instalación del Moodle   
 ![](https://github.com/IanRomero99/UF4-A1-Instalacion-Moodle/blob/main/Captura%2016%20moodle.JPG)
+
+Seguidamente nos aparecerá varias comandos o configuraciones que en todas en mi caso pone que se han realizado con éxito  
+![](https://github.com/IanRomero99/UF4-A1-Instalacion-Moodle/blob/main/Captura%2017%20moodle.JPG)
+
+Este es el uno de los últimos pasos que tendremos que poner nuestras credenciales como por ejemplo el nombre de usuario, la contraseña, el correo y muchas más cosas que te piden que se muestra en esta imagen  
+![](https://github.com/IanRomero99/UF4-A1-Instalacion-Moodle/blob/main/Captura%2018%20moodle.JPG)
+
+Y para terminar nuestra instalación en las dos primeras configuraciones que nos pide hay que poner en el nombre completo del sitio (mylocalmoodle) y en el nombre corto (mymoodle)  
+![](https://github.com/IanRomero99/UF4-A1-Instalacion-Moodle/blob/main/Captura%2019%20moodle.JPG)
+
+
+
+
 
 
 
