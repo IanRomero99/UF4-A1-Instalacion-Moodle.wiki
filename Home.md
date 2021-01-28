@@ -62,6 +62,9 @@ Este es el uno de los últimos pasos que tendremos que poner nuestras credencial
 Y para terminar nuestra instalación en las dos primeras configuraciones que nos pide hay que poner en el nombre completo del sitio (mylocalmoodle) y en el nombre corto (mymoodle)  
 ![](https://github.com/IanRomero99/UF4-A1-Instalacion-Moodle/blob/main/Captura%2019%20moodle.JPG)
 
+Y ya habremos acabado nuestra instalación de Moodle 
+![](https://github.com/IanRomero99/UF4-A1-Instalacion-Moodle/blob/main/Captura%2020%20moodle.JPG)
+
 
 
 
