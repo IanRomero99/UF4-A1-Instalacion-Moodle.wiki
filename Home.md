@@ -5,7 +5,7 @@
  El procesador recomendando puede ser mínimo 1Ghz
  La memoria recomendada es de 1GB pero es mejor tener más memoria
  
-### INSTALACIÓN MOODLE:
+### INSTALACIÓN MOODLE: https://github.com/IanRomero99/UF3-A4-wordpress/wiki
 
 Aquí vamos a dejar el manual del xampp: 
 
