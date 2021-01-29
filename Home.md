@@ -5,7 +5,10 @@
  El procesador recomendando puede ser mínimo 1Ghz
  La memoria recomendada es de 1GB pero es mejor tener más memoria
  
-INSTALACIÓN:
+### INSTALACIÓN MOODLE:
+
+Aquí vamos a dejar el manual del xampp: 
+
 
 Empezamos primero buscamos (Moodle) en el buscador de cualquier navegador para poder descargarlo en local y en la imagen aparecerá para poder instalar de dos maneras en .tar o en .zip en mi caso lo he instalado en .zip 
 ![](https://github.com/IanRomero99/UF4-A1-Instalacion-Moodle/blob/main/Captura%201%20moodle.JPG)
